@@ -1,0 +1,58 @@
+import type { Testimonial } from './types'
+
+export const testimonials: Testimonial[] = [
+  {
+    id: 'test-001',
+    name: 'Ray Gutierrez',
+    company: 'Gutierrez Renovations LLC',
+    city: 'Austin, TX',
+    avatar: 'https://picsum.photos/seed/ray-g/100/100',
+    quote: 'Before Proofly, we were losing hours every week chasing down job photos and hand-writing invoices. Now everything is documented automatically and our clients can see progress in real time. We got paid 40% faster in our first month.',
+    rating: 5,
+  },
+  {
+    id: 'test-002',
+    name: 'Amanda Thornton',
+    company: 'Thornton Home Services',
+    city: 'San Antonio, TX',
+    avatar: 'https://picsum.photos/seed/amanda-t/100/100',
+    quote: 'The photo compliance tracking alone was worth the switch. My installers know exactly what documentation is expected, and clients love seeing the before-and-after galleries. Disputes dropped to almost zero.',
+    rating: 5,
+  },
+  {
+    id: 'test-003',
+    name: 'Derek Washington',
+    company: 'Capitol City Contracting',
+    city: 'Round Rock, TX',
+    avatar: 'https://picsum.photos/seed/derek-w/100/100',
+    quote: 'Managing three crews used to be a nightmare of text messages and phone calls. With Proofly, I can see who is clocked in, what stage each job is at, and whether my guys are hitting their photo requirements, all from one dashboard.',
+    rating: 5,
+  },
+  {
+    id: 'test-004',
+    name: 'Lisa Tran',
+    company: 'Tran Tile & Stone',
+    city: 'Cedar Park, TX',
+    avatar: 'https://picsum.photos/seed/lisa-t/100/100',
+    quote: 'The digital document signing saved us so much time. Clients sign contracts and change orders right from their phone. No more chasing paper or waiting days for signatures. Our close rate went up 25% because we move faster now.',
+    rating: 4,
+  },
+  {
+    id: 'test-005',
+    name: 'Marcus Bell',
+    company: 'Bell Brothers Construction',
+    city: 'Pflugerville, TX',
+    avatar: 'https://picsum.photos/seed/marcus-b/100/100',
+    quote: 'I was skeptical about ranking my installers, but the scorecard system actually motivated my team. My top guys love seeing their stats, and the ones who needed improvement knew exactly where to focus. Quality has gone way up across the board.',
+    rating: 5,
+  },
+  {
+    id: 'test-006',
+    name: 'Jessica Morales',
+    company: 'JM Remodeling Co.',
+    city: 'Kyle, TX',
+    avatar: 'https://picsum.photos/seed/jessica-m/100/100',
+    quote: 'We used to lose money on jobs because we could not prove what work was done when a client disputed charges. Now every phase is documented with timestamped photos. Proofly paid for itself on the very first job we used it on.',
+    rating: 5,
+  },
+]
